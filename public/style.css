@@ -151,6 +151,11 @@ h1 {
   background: var(--card); font-size: 14px;
 }
 
+.disclose-top {
+  margin: 0 0 14px; padding: 8px 12px;
+  border: 2px dashed var(--kraft); border-radius: 10px;
+  background: rgba(255, 250, 242, 0.85); color: var(--muted); font-size: 12.5px;
+}
 .cards { display: grid; gap: 16px; margin-bottom: 18px; }
 /* 선물 태그 카드 */
 .tag-card {

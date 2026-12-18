@@ -11,6 +11,8 @@
   예산 초과 0, 제외 관계 0, 추천 3개 이상인지 확인한다
 - **배포:** `git push origin main` → Netlify 자동 배포. `netlify.toml`이 `public/` 폴더만 올린다.
   Netlify CLI 등으로 직접 배포하지 않는다. Netlify 새 프로젝트는 기본 비공개라 공유 → Public 으로 바꿔야 한다.
+  - 사이트: https://gift-pick.netlify.app (Netlify 프로젝트 gift-pick, 공개)
+  - 저장소: https://github.com/0322kazuha-code/gift-pick
 
 ## 파일 구조
 

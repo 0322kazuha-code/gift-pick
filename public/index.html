@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>뭐 사주지? - 30초 선물 추천</title>
+  <meta name="description" content="생일, 기념일, 집들이 선물 고민 끝. 질문 6개에 답하면 예산에 맞는 선물 3개를 골라 드려요.">
+  <meta property="og:title" content="뭐 사주지? - 30초 선물 추천">
+  <meta property="og:description" content="질문 6개에 답하면 예산에 맞는 선물 3개를 골라 드려요.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#fbf3e7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <button type="button" class="brand" id="home-btn">뭐 사주지?</button>
+    </header>
+
+    <!-- 첫 화면 -->
+    <section id="intro" class="screen">
+      <div class="hero" id="hero-art"></div>
+      <h1>선물 고민,<br><span class="hl">30초</span>면 끝</h1>
+      <p class="sub">질문 6개에 답하면<br>예산에 딱 맞는 선물 3개를 골라 드려요.</p>
+      <button type="button" class="btn-main" id="start-btn">선물 고르러 가기</button>
+      <ul class="occasions">
+        <li>생일</li><li>기념일</li><li>집들이</li><li>감사·답례</li><li>응원</li><li>연말</li>
+      </ul>
+    </section>
+
+    <!-- 질문 화면 -->
+    <section id="quiz" class="screen hidden">
+      <div class="quiz-head">
+        <button type="button" class="back" id="back-btn" aria-label="이전 질문">←</button>
+        <div class="progress"><div id="bar"></div></div>
+        <span class="step" id="step-text">1/6</span>
+      </div>
+      <h2 class="question" id="question"></h2>
+      <div class="options" id="options"></div>
+    </section>
+
+    <!-- 결과 화면 -->
+    <section id="result" class="screen hidden">
+      <p class="eyebrow">추천 결과</p>
+      <h2 class="result-title" id="result-title"></h2>
+      <div class="chips" id="result-chips"></div>
+      <div class="cards" id="cards"></div>
+      <button type="button" class="btn-line" id="more-btn">다른 선물 3개 더 보기</button>
+      <div class="row">
+        <button type="button" class="btn-main small" id="share-btn">친구에게 공유하기</button>
+        <button type="button" class="btn-line small" id="retry-btn">처음부터 다시</button>
+      </div>
+      <p class="share-msg" id="share-msg" aria-live="polite"></p>
+    </section>
+
+    <footer class="foot">
+      <p class="disclose">이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p>가격과 재고는 쿠팡에서 확인해 주세요. 추천은 재미로 보는 참고용이에요.</p>
+    </footer>
+  </div>
+
+  <script src="data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

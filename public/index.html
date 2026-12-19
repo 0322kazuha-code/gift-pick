@@ -14,11 +14,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="뭐 사주지? 선물 고민 30초면 끝">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gift-pick.netlify.app/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#fbf3e7">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <div class="app">
@@ -32,9 +34,33 @@
       <h1>선물 고민,<br><span class="hl">30초</span>면 끝</h1>
       <p class="sub">질문 6개에 답하면<br>예산에 딱 맞는 선물 3개를 골라 드려요.</p>
       <button type="button" class="btn-main" id="start-btn">선물 고르러 가기</button>
-      <ul class="occasions">
-        <li>생일</li><li>기념일</li><li>집들이</li><li>감사·답례</li><li>응원</li><li>연말</li>
+      <button type="button" class="xmas hidden" id="xmas" data-occ="xmas">
+        <b>크리스마스 선물 바로 고르기</b>
+        <span>도착 예정일은 쿠팡에서 꼭 확인하세요</span>
+      </button>
+      <ul class="occasions" aria-label="날짜별로 바로 고르기">
+        <li><button type="button" data-occ="bday">생일</button></li>
+        <li><button type="button" data-occ="anniv">기념일</button></li>
+        <li><button type="button" data-occ="house">집들이</button></li>
+        <li><button type="button" data-occ="thanks">감사·답례</button></li>
+        <li><button type="button" data-occ="cheer">응원</button></li>
+        <li><button type="button" data-occ="xmas">연말</button></li>
       </ul>
+      <nav class="guides" aria-labelledby="guides-title">
+        <h2 id="guides-title">상황별 선물 모음</h2>
+        <!-- guides:start -->
+        <ul>
+          <li><a href="/guide/christmas.html">크리스마스 선물 추천</a></li>
+          <li><a href="/guide/girlfriend-birthday.html">여자친구 생일 선물 추천</a></li>
+          <li><a href="/guide/boyfriend-birthday.html">남자친구 생일 선물 추천</a></li>
+          <li><a href="/guide/parents.html">부모님 선물 추천</a></li>
+          <li><a href="/guide/coworker-thanks.html">직장 동료 선물 추천</a></li>
+          <li><a href="/guide/housewarming.html">집들이 선물 추천</a></li>
+          <li><a href="/guide/under-10000.html">1만 원 이하 선물 추천</a></li>
+          <li><a href="/guide/cheer-up.html">응원 선물 추천</a></li>
+        </ul>
+        <!-- guides:end -->
+      </nav>
     </section>
 
     <!-- 질문 화면 -->
@@ -69,7 +95,9 @@
     </footer>
   </div>
 
-  <script src="data.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="data.js?v=5"></script>
+  <script src="links.js?v=5"></script>
+  <script src="icons.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
